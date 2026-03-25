@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv .venv)",
+      "Bash(uv --version)",
+      "Bash(uv venv:*)"
+    ]
+  }
+}

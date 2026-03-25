@@ -1,0 +1,23 @@
+LlamaIndex is a data framework for LLM-based applications to ingest, structure, and access private or domain-specific data.
+
+Key features of LlamaIndex:
+- Data connectors: Ingest your existing data sources and data formats (APIs, PDFs, docs, SQL, etc.)
+- Data indexes: Structure your data in intermediate representations that are easy and performant for LLMs to consume.
+- Engines: Natural language access to your data. For example: query engines are powerful retrieval interfaces for knowledge-augmented output; chat engines are conversational interfaces for multi-message "back and forth" interactions with your data.
+- Data agents: LLM-powered knowledge workers augmented by tools, from simple helper functions to API integrations.
+- Application integrations: Tie LlamaIndex back into the rest of your ecosystem.
+
+Retrieval-Augmented Generation (RAG) is a technique that enhances LLM responses by retrieving relevant context from a knowledge base before generating an answer.
+
+RAG workflow:
+1. Index: Documents are loaded, chunked, embedded, and stored in a vector store.
+2. Retrieve: On a user query, the most semantically similar chunks are retrieved.
+3. Generate: The retrieved context is passed to the LLM along with the query to produce a grounded answer.
+
+Benefits of RAG:
+- Reduces hallucinations by grounding responses in real documents.
+- Enables LLMs to answer questions about private or recent data not in training.
+- More cost-effective than fine-tuning for knowledge injection.
+- Easy to update: just re-index new or changed documents.
+
+LlamaIndex supports multiple vector stores including FAISS, Chroma, Pinecone, Weaviate, and its own in-memory SimpleVectorStore.
